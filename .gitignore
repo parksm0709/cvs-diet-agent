@@ -1,0 +1,12 @@
+# 비밀 정보 (절대 올리지 않음)
+.streamlit/secrets.toml
+.env
+
+# 편의점 사이트에서 수집한 원본·매칭 보고서 (재배포 허용 여부 불분명)
+data/cvs_prices.csv
+data/price_match_report.csv
+
+# 파이썬 캐시·가상환경
+__pycache__/
+*.pyc
+.venv/

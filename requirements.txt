@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+altair
+pypdf
+google-genai
+beautifulsoup4
