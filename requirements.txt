@@ -5,3 +5,4 @@ altair
 pypdf
 google-genai
 beautifulsoup4
+anthropic
